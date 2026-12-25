@@ -1,5 +1,4 @@
 public class ReverseLinkedList {
-    // Giữ nguyên định nghĩa ListNode của đề bài
     static class ListNode {
         int val;
         ListNode next;
