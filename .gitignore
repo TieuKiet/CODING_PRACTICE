@@ -1,5 +1,4 @@
 # Bỏ qua toàn bộ thư mục PRACTICE để tránh quét trùng repo con
-PRACTICE/
 
 # Các file test cá nhân
 t.py
