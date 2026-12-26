@@ -1,7 +1,7 @@
-import java.util.NoSuchElementException;
+﻿import java.util.NoSuchElementException;
 
 public class EnhancedLinkedList <E> implements EnhancedListInterface <E> {
-    private ListNode <E> head = null;
+    private List_Node <E> head = null;
     private int numNodes;
 
     public boolean isEmpty() {return numNodes == 0;}
@@ -13,7 +13,7 @@ public class EnhancedLinkedList <E> implements EnhancedListInterface <E> {
     }
 
     public boolean contains (E items) {
-        ListNode <E> cur = head;
+        List_Node <E> cur = head;
         while (cur != null) {
             if (cur.getValue().equals(items)) {return true;}
             cur = cur.getNext();
@@ -22,7 +22,7 @@ public class EnhancedLinkedList <E> implements EnhancedListInterface <E> {
     }
 
     public void addFirst(E item) {
-        ListNode <E> newnode = new ListNode <E> (item);
+        List_Node <E> newnode = new List_Node <E> (item);
         newnode.setNext(head);
         head = newnode;
 
@@ -30,7 +30,7 @@ public class EnhancedLinkedList <E> implements EnhancedListInterface <E> {
     }
 
     public E removeFirst() throws NoSuchElementException {
-        ListNode <E> removevalue;
+        List_Node <E> removevalue;
         if (numNodes == 0) throw new NoSuchElementException("Can't remove from empty list");
 
         removevalue = head;
@@ -43,7 +43,7 @@ public class EnhancedLinkedList <E> implements EnhancedListInterface <E> {
 
     public void print() throws NoSuchElementException {
         if (head == null) throw new NoSuchElementException("Nothing to print...");
-        ListNode <E> cur = head;
+        List_Node <E> cur = head;
         for (int i = 0; i<numNodes; i++) {
             System.out.print(cur.getValue() + " ");
             cur = cur.getNext();
@@ -51,21 +51,21 @@ public class EnhancedLinkedList <E> implements EnhancedListInterface <E> {
         System.out.println();
     }
 
-    public ListNode <E> getHead() {return head;}
+    public List_Node <E> getHead() {return head;}
 
-    public void addAfter(ListNode <E> current, E items) {
+    public void addAfter(List_Node <E> current, E items) {
         if (current != null) { 
-		ListNode<E> p = new ListNode<E>(items);
+		List_Node<E> p = new List_Node<E>(items);
 		p.setNext(current.getNext());
 		current.setNext(p);
 
 	    } else { // insert item at front
-		    head = new ListNode <E> (items, head);
+		    head = new List_Node <E> (items, head);
 	    }
 	    numNodes++;
     }
     
-    public E removeAfter(ListNode <E> current) throws NoSuchElementException {
+    public E removeAfter(List_Node <E> current) throws NoSuchElementException {
         E tmp;
         if (numNodes == 0) throw new NoSuchElementException("Can't remove element from empty list");
         if (current != null) {
@@ -85,8 +85,8 @@ public class EnhancedLinkedList <E> implements EnhancedListInterface <E> {
     }
 
     public E remove(E items) throws NoSuchElementException { // xóa node có giá trị = items
-        ListNode <E> prev = null;
-        ListNode <E> cur = head;
+        List_Node <E> prev = null;
+        List_Node <E> cur = head;
         while (cur != null) {
             if (cur.getValue().equals(items)) {
                 return removeAfter(prev);

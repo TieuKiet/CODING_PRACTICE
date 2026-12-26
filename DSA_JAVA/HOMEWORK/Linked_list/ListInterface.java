@@ -1,4 +1,4 @@
-import java.util.*;
+﻿import java.util.*;
 
 public interface ListInterface <E> {
     public boolean isEmpty();

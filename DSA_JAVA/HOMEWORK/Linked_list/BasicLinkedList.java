@@ -1,7 +1,7 @@
-import java.util.NoSuchElementException;
+﻿import java.util.NoSuchElementException;
 
 class BasicLinkedList <E> implements ListInterface <E> {
-    private ListNode <E> head;
+    private List_Node <E> head;
     private int numNodes = 0;
 
     public boolean isEmpty() {
@@ -18,7 +18,7 @@ class BasicLinkedList <E> implements ListInterface <E> {
     }
 
     public boolean contains(E item) {
-        ListNode <E> tmp = head;
+        List_Node <E> tmp = head;
         while (tmp != null) {
             if (tmp.getValue().equals(item)) {
                 return true;
@@ -29,7 +29,7 @@ class BasicLinkedList <E> implements ListInterface <E> {
     }
 
     public void addFirst(E item) {
-        ListNode <E> newnode = new ListNode <E> (item);
+        List_Node <E> newnode = new List_Node <E> (item);
         newnode.setNext(head);
         head = newnode;
 
@@ -37,7 +37,7 @@ class BasicLinkedList <E> implements ListInterface <E> {
     }
 
     public E removeFirst() throws NoSuchElementException {
-        ListNode <E> removevalue;
+        List_Node <E> removevalue;
         if (numNodes == 0) throw new NoSuchElementException("Can't remove from empty list");
 
         removevalue = head;
@@ -50,7 +50,7 @@ class BasicLinkedList <E> implements ListInterface <E> {
 
     public void print() throws NoSuchElementException {
         if (head == null) throw new NoSuchElementException("Nothing to print...");
-        ListNode <E> cur = head;
+        List_Node <E> cur = head;
         for (int i = 0; i<numNodes; i++) {
             System.out.print(cur.getValue() + " ");
             cur = cur.getNext();

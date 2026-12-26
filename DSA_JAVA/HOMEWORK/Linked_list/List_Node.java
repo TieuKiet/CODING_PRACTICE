@@ -1,18 +1,19 @@
-class ListNode <E> {
+﻿
+class List_Node <E> {
     private E value;
-    private ListNode <E> next;
+    private List_Node <E> next;
 
-    public ListNode(E items) {
+    public List_Node(E items) {
         value = items;
         next = null;
     }
 
-    public ListNode(E items, ListNode <E> n) {
+    public List_Node(E items, List_Node <E> n) {
         value = items;
         next = n;
     }
 
-    public ListNode <E> getNext() {
+    public List_Node <E> getNext() {
         return next;
     }
 
@@ -20,7 +21,7 @@ class ListNode <E> {
         return value;
     }
 
-    public void setNext(ListNode <E> n) {
+    public void setNext(List_Node <E> n) {
         next = n;
     }
 

@@ -1,3 +1,4 @@
+﻿
 import java.util.*;
 
 public class Main {
@@ -46,7 +47,7 @@ public class Main {
 
 		System.out.println();
 		System.out.println("Part 2");
-		ListNode <String> current = list.getHead();
+		List_Node <String> current = list.getHead();
 		list.addAfter(current, "xxx");
 		list.addAfter(current, "yyy");
 		list.print();
