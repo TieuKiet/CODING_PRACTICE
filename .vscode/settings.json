@@ -1,6 +1,7 @@
 {
     "java.project.sourcePaths": [
-        "DSA_JAVA\\PRACTICE\\STACK_AND_QUEUE"
+        "DSA_JAVA\\PRACTICE\\STACK_AND_QUEUE",
+        "DSA_JAVA\\HOMEWORK\\Linked_list"
     ],
     "java.project.referencedLibraries": []
 }

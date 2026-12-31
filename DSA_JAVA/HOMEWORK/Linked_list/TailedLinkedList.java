@@ -63,7 +63,6 @@ public class TailedLinkedList <E> implements EnhancedListInterface <E> {
         if (curr != null) {
             var newnode = new List_Node <E> (item, curr.getNext());
             curr.setNext(newnode);
-            num_nodes++;
         } 
         else {
             head = new List_Node<E>(item, head);
@@ -109,7 +108,6 @@ public class TailedLinkedList <E> implements EnhancedListInterface <E> {
         }
         throw new NoSuchElementException("Can't find element to remove");
     } 
-
 	public static void main(String [] args) throws NoSuchElementException {
 		TailedLinkedList <String> list = new TailedLinkedList <String>();
         System.out.println("TAILED LINKED LIST");
